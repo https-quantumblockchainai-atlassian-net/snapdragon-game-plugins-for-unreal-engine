@@ -1,4 +1,6 @@
 # Snapdragon™ Game Plugins for Unreal Engine
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fhttps-quantumblockchainai-atlassian-net%2Fsnapdragon-game-plugins-for-unreal-engine.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fhttps-quantumblockchainai-atlassian-net%2Fsnapdragon-game-plugins-for-unreal-engine?ref=badge_shield)
+
 
 ### Table of contents
 - [Snapdragon™ Game Plugins for Unreal Engine](#snapdragon-game-plugins-for-unreal-engine)
@@ -81,3 +83,5 @@ This plugin enables hardware acceleration of AI model inference on devices with 
 # License
 
 Snapdragon™ Game Super Resolution is licensed under the BSD 3-clause “New” or “Revised” License. Check out the [LICENSE](LICENSE) for more details.
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fhttps-quantumblockchainai-atlassian-net%2Fsnapdragon-game-plugins-for-unreal-engine.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fhttps-quantumblockchainai-atlassian-net%2Fsnapdragon-game-plugins-for-unreal-engine?ref=badge_large)
